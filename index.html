@@ -1,61 +1,86 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Levelling</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the Australian legal system through an interactive courtroom.">
+  <title>Levelling — the courtroom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="courtroom.js" defer></script>
 </head>
 <body>
-
-  <!-- Navigation -->
-  <nav class="nav">
-    <a href="about.html">About</a>
-    <a href="services.html">Services</a>
-    <a href="support.html">Support</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-
-  <!-- Hero Section -->
-  <section class="hero">
-    <h1 class="logo">Levelling</h1>
-    <h2 class="tagline">
-      the courtroom for<br>
-      selfrepresented litigants
-    </h2>
-  </section>
-
-  <!-- Content -->
-  <section class="content">
-
-    <div class="card">
-      <h3>What does Levelling do?</h3>
-      <p>
-        Levelling helps self-represented litigants to better understand how the legal system works.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>How does Levelling do this?</h3>
-      <ul>
-        <li>
-          <a href="annotated-judgments.html">
-            Annotated judgments and decisions of courts and tribunals
-          </a>
-        </li>
-        <li>
-          <a href="plain-english.html">
-            Plain-English explanations of legal language
-          </a>
-        </li>
-      </ul>
-    </div>
-
-  </section>
-
+  <a class="skip" href="#courtroom">Skip to the courtroom</a>
+  <header class="shell header">
+    <a class="brand" href="index.html" aria-label="Levelling home"><span class="wordmark">Levelling</span><span class="tagline">the courtroom</span></a>
+    <nav aria-label="Main navigation"><a href="#purpose">About</a><a href="navigate.html#support">Support</a></nav>
+  </header>
+  <main class="shell">
+    <section id="purpose" class="purpose">
+      <h1>What is our purpose?</h1>
+      <p>To help self-represented litigants navigate the Australian legal system and cultivate legal literacy among young Australians.</p>
+    </section>
+    <section id="courtroom" class="courtroom-section" aria-labelledby="courtroom-title">
+      <div class="section-head">
+        <div><h2 id="courtroom-title">Enter the courtroom.</h2><p class="instructions">Hover over a part of the courtroom to discover what it can teach you. Select it to explore.</p></div>
+      </div>
+      <div class="interactive-layout">
+        <div class="room" aria-label="Illustrative courtroom floor plan">
+          <div class="room-heading"><span>COURTROOM</span><span>Illustrative layout · not to scale</span></div>
+          <div class="plan">
+            <a class="zone bench" href="navigate.html#judgments" data-topic="Annotated judgments" data-description="Understand how courts reach decisions, interpret legal reasoning and make orders." data-action="Explore judgments">
+              <span class="furniture bench-line" aria-hidden="true"></span><span class="zone-name">Judge's bench</span><span class="zone-topic">Annotated judgments</span>
+            </a>
+            <a class="zone associate" href="navigate.html#procedure" data-topic="Court procedures" data-description="Learn about the stages of a proceeding, common court documents and procedural resources." data-action="Explore court procedures">
+              <span class="zone-name">Judge's associate</span><span class="zone-topic">Court procedures</span>
+            </a>
+            <a class="zone witness" href="navigate.html#evidence" data-topic="Evidence and affidavits" data-description="Learn how legal documents and evidence fit into a proceeding, including affidavits and witness testimony." data-action="Explore evidence">
+              <span class="zone-name">Witness box</span><span class="zone-topic">Evidence and affidavits</span>
+            </a>
+            <a class="zone recording" href="navigate.html#transcripts" data-topic="Court transcripts" data-description="Understand what transcripts record and explore resources for understanding the language of proceedings." data-action="Explore transcripts">
+              <span class="zone-name">Recording devices</span><span class="zone-topic">Court transcripts</span>
+            </a>
+            <a class="zone officer" href="navigate.html#preparation" data-topic="Preparing for court" data-description="Familiarise yourself with courtroom roles, etiquette and preparation before attending a hearing." data-action="Prepare for court">
+              <span class="zone-name">Court officer</span><span class="zone-topic">Preparing for court</span>
+            </a>
+            <a class="zone bar" href="navigate.html#submissions" data-topic="Submissions and hearings" data-description="Explore the purpose of oral and written submissions and how arguments are presented in court." data-action="Explore hearings">
+              <span class="furniture bar-line" aria-hidden="true"></span><span class="zone-name">Bar table</span><span class="zone-topic">Submissions and hearings</span>
+            </a>
+            <a class="zone respondent" href="navigate.html#responding" data-topic="Responding to proceedings" data-description="Discover resources for understanding documents you have received and the relevant procedural pathway." data-action="Explore responding">
+              <span class="zone-name">Respondent</span><span class="zone-topic">Responding to proceedings</span>
+            </a>
+            <a class="zone applicant" href="navigate.html#commencing" data-topic="Commencing proceedings" data-description="Learn about courts, tribunals and the documents commonly involved when bringing a matter." data-action="Explore commencing">
+              <span class="zone-name">Applicant</span><span class="zone-topic">Commencing proceedings</span>
+            </a>
+            <a class="zone solicitors" href="navigate.html#support" data-topic="Find legal assistance" data-description="Discover official legal information, referrals and existing services that may help with your own matter." data-action="Find legal assistance">
+              <span class="zone-name">Solicitors</span><span class="zone-topic">Find legal assistance</span>
+            </a>
+            <div class="gallery-railing" aria-hidden="true"></div>
+            <a class="zone gallery" href="casebook.html" data-topic="Explore the law" data-description="Step into the public gallery for the Casebook, fascinating legal stories, landmark decisions and interactive legal learning." data-action="Enter the public gallery">
+              <div class="seats" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <span class="zone-name">Public gallery</span><span class="zone-topic">Explore the law · The Casebook</span>
+            </a>
+            <div class="entry" aria-hidden="true">ENTRANCE</div>
+          </div>
+        </div>
+        <aside class="preview" aria-label="Selected courtroom resource">
+          <div class="preview-content" aria-live="polite">
+            <p class="preview-location" id="preview-location">Levelling</p>
+            <h3 id="preview-title">The courtroom is yours to explore.</h3>
+            <p id="preview-description">Every area of the courtroom introduces a different aspect of Australia's legal system. Choose an area to begin.</p>
+            <a id="preview-link" class="button" href="navigate.html">Browse all resources <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="legend">
+            <span><i class="legend-navigate"></i>Navigate the law</span>
+            <span><i class="legend-explore"></i>Explore the law</span>
+          </div>
+        </aside>
+      </div>
+      <p class="room-note">An educational illustration. Courtroom layouts and participants vary by jurisdiction and type of proceeding.</p>
+    </section>
+  </main>
+  <footer class="shell footer"><p>Levelling provides general legal education, not individual legal advice.</p><a href="navigate.html#support">Find legal support ↗</a></footer>
 </body>
 </html>
-
-
-
-
